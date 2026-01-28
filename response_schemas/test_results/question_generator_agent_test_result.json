@@ -1,0 +1,72 @@
+{
+  "agent_name": "Question Generator Agent",
+  "agent_id": "697a04b888953e3309db36c2",
+  "test_message": "Company: TechFlow Inc. Industry: SaaS. Product: AutoFlow - marketing automation platform. Target Audience: Marketing managers. Generate 5-7 questions to clarify brand voice, content goals, and video style.",
+  "expected_purpose": "custom",
+  "timestamp": "2026-01-28T12:48:37.198528",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "questions": [
+        {
+          "question_id": "q1",
+          "question_text": "How would you describe the ideal brand voice for TechFlow Inc.\u2014should it be professional, conversational, energetic, or another style?",
+          "category": "brand_tone",
+          "importance": "high",
+          "suggested_answer_format": "Short descriptive phrases or adjectives (e.g., professional, witty, friendly, authoritative)"
+        },
+        {
+          "question_id": "q2",
+          "question_text": "What specific outcomes or actions do you want viewers to take after watching content about AutoFlow?",
+          "category": "content_goals",
+          "importance": "high",
+          "suggested_answer_format": "List of desired actions (e.g., sign up for a demo, visit website, download whitepaper)"
+        },
+        {
+          "question_id": "q3",
+          "question_text": "Are there any common challenges or pain points your target audience of marketing managers face that AutoFlow solves particularly well?",
+          "category": "target_audience",
+          "importance": "high",
+          "suggested_answer_format": "List of 2-3 main pain points"
+        },
+        {
+          "question_id": "q4",
+          "question_text": "How does AutoFlow differentiate itself from other marketing automation platforms on the market?",
+          "category": "differentiators",
+          "importance": "high",
+          "suggested_answer_format": "Short bullet points highlighting key features or advantages"
+        },
+        {
+          "question_id": "q5",
+          "question_text": "What type of video style best represents your brand and goals\u2014such as animated explainer, testimonial, product demo, or story-driven narrative?",
+          "category": "content_goals",
+          "importance": "medium",
+          "suggested_answer_format": "Choose one or more: animated explainer, live-action demo, customer testimonial, case study, other (please specify)"
+        },
+        {
+          "question_id": "q6",
+          "question_text": "Would you like the content to include humor or maintain a more formal and informative tone?",
+          "category": "brand_tone",
+          "importance": "medium",
+          "suggested_answer_format": "Simple choice (e.g., humorous, formal, informative, mix)"
+        },
+        {
+          "question_id": "q7",
+          "question_text": "Are there any visual or brand guidelines (e.g., color schemes, logos, style guides) that should be strictly followed in video creation?",
+          "category": "other",
+          "importance": "medium",
+          "suggested_answer_format": "Yes/No. If yes, please specify or attach guidelines."
+        }
+      ],
+      "total_questions": 7,
+      "rationale": "These questions are designed to clarify TechFlow Inc.'s brand voice, target audience needs, unique differentiators, content objectives, and visual/video style preferences for producing tailored and effective marketing content for AutoFlow."
+    },
+    "metadata": {
+      "agent_name": "Question Generator Agent",
+      "timestamp": "2024-06-12T18:54:24Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"questions\": [\n      {\n        \"question_id\": \"q1\",\n        \"question_text\": \"How would you describe the ideal brand voice for TechFlow Inc.\u2014should it be professional, conversational, energetic, or another style?\",\n        \"category\": \"brand_tone\",\n        \"importance\": \"high\",\n        \"suggested_answer_format\": \"Short descriptive phrases or adjectives (e.g., professional, witty, friendly, authoritative)\"\n      },\n      {\n        \"question_id\": \"q2\",\n        \"question_text\": \"What specific outcomes or actions do you want viewers to take after watching content about AutoFlow?\",\n        \"category\": \"content_goals\",\n        \"importance\": \"high\",\n        \"suggested_answer_format\": \"List of desired actions (e.g., sign up for a demo, visit website, download whitepaper)\"\n      },\n      {\n        \"question_id\": \"q3\",\n        \"question_text\": \"Are there any common challenges or pain points your target audience of marketing managers face that AutoFlow solves particularly well?\",\n        \"category\": \"target_audience\",\n        \"importance\": \"high\",\n        \"suggested_answer_format\": \"List of 2-3 main pain points\"\n      },\n      {\n        \"question_id\": \"q4\",\n        \"question_text\": \"How does AutoFlow differentiate itself from other marketing automation platforms on the market?\",\n        \"category\": \"differentiators\",\n        \"importance\": \"high\",\n        \"suggested_answer_format\": \"Short bullet points highlighting key features or advantages\"\n      },\n      {\n        \"question_id\": \"q5\",\n        \"question_text\": \"What type of video style best represents your brand and goals\u2014such as animated explainer, testimonial, product demo, or story-driven narrative?\",\n        \"category\": \"content_goals\",\n        \"importance\": \"medium\",\n        \"suggested_answer_format\": \"Choose one or more: animated explainer, live-action demo, customer testimonial, case study, other (please specify)\"\n      },\n      {\n        \"question_id\": \"q6\",\n        \"question_text\": \"Would you like the content to include humor or maintain a more formal and informative tone?\",\n        \"category\": \"brand_tone\",\n        \"importance\": \"medium\",\n        \"suggested_answer_format\": \"Simple choice (e.g., humorous, formal, informative, mix)\"\n      },\n      {\n        \"question_id\": \"q7\",\n        \"question_text\": \"Are there any visual or brand guidelines (e.g., color schemes, logos, style guides) that should be strictly followed in video creation?\",\n        \"category\": \"other\",\n        \"importance\": \"medium\",\n        \"suggested_answer_format\": \"Yes/No. If yes, please specify or attach guidelines.\"\n      }\n    ],\n    \"total_questions\": 7,\n    \"rationale\": \"These questions are designed to clarify TechFlow Inc.'s brand voice, target audience needs, unique differentiators, content objectives, and visual/video style preferences for producing tailored and effective marketing content for AutoFlow.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Question Generator Agent\",\n    \"timestamp\": \"2024-06-12T18:54:24Z\"\n  }\n}"
+}

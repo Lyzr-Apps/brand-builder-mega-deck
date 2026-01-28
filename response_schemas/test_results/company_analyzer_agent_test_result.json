@@ -1,0 +1,41 @@
+{
+  "agent_name": "Company Analyzer Agent",
+  "agent_id": "697a04a3a5d355f8aa48b9cb",
+  "test_message": "Company: TechFlow Inc. Industry: SaaS. Description: We build workflow automation tools for marketing teams. Mission: Empower marketers to focus on creativity, not repetitive tasks. Product: AutoFlow - AI-powered marketing automation platform. Features: Email sequences, social media scheduling, analytics dashboard. Benefits: Save 10 hours/week, increase engagement by 40%. Target Audience: Marketing managers at mid-sized companies.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-28T12:48:27.519726",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "messaging_points": [
+        "Empower marketing teams to focus on creative work",
+        "Automate repetitive marketing tasks with AI",
+        "Boost engagement and save significant time"
+      ],
+      "value_propositions": [
+        "Save 10 hours per week through automation",
+        "Increase audience engagement by up to 40%",
+        "Centralize marketing efforts in one intuitive platform"
+      ],
+      "target_audience": "Marketing managers at mid-sized companies",
+      "key_features": [
+        "Automated email sequences",
+        "Social media scheduling",
+        "Comprehensive analytics dashboard"
+      ],
+      "unique_selling_points": [
+        "AI-powered automation tailored for marketing teams",
+        "Balances creative freedom with operational efficiency",
+        "Concrete, measurable benefits (time saved, engagement uplift)"
+      ],
+      "analysis_summary": "TechFlow Inc.'s AutoFlow is a SaaS solution addressing the needs of marketing managers in mid-sized companies by offering an AI-powered platform that automates routine marketing tasks, such as email sequencing and social media scheduling, while providing actionable analytics. Its mission-driven approach emphasizes freeing up marketers for creative work, and its value is underscored by evidence-backed claims of time savings and increased engagement."
+    },
+    "metadata": {
+      "agent_name": "Company Analyzer Agent",
+      "timestamp": "2024-06-13T17:55:17Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"messaging_points\": [\n      \"Empower marketing teams to focus on creative work\",\n      \"Automate repetitive marketing tasks with AI\",\n      \"Boost engagement and save significant time\"\n    ],\n    \"value_propositions\": [\n      \"Save 10 hours per week through automation\",\n      \"Increase audience engagement by up to 40%\",\n      \"Centralize marketing efforts in one intuitive platform\"\n    ],\n    \"target_audience\": \"Marketing managers at mid-sized companies\",\n    \"key_features\": [\n      \"Automated email sequences\",\n      \"Social media scheduling\",\n      \"Comprehensive analytics dashboard\"\n    ],\n    \"unique_selling_points\": [\n      \"AI-powered automation tailored for marketing teams\",\n      \"Balances creative freedom with operational efficiency\",\n      \"Concrete, measurable benefits (time saved, engagement uplift)\"\n    ],\n    \"analysis_summary\": \"TechFlow Inc.'s AutoFlow is a SaaS solution addressing the needs of marketing managers in mid-sized companies by offering an AI-powered platform that automates routine marketing tasks, such as email sequencing and social media scheduling, while providing actionable analytics. Its mission-driven approach emphasizes freeing up marketers for creative work, and its value is underscored by evidence-backed claims of time savings and increased engagement.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Company Analyzer Agent\",\n    \"timestamp\": \"2024-06-13T17:55:17Z\"\n  }\n}"
+}

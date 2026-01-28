@@ -1,0 +1,125 @@
+{
+  "agent_name": "Question Generator Agent",
+  "agent_id": "697a04b888953e3309db36c2",
+  "agent_purpose": "custom",
+  "description": "Generates follow-up questions with structured metadata including question_id, question_text, category, importance, and suggested_answer_format to gather brand and content information",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "questions": [
+        {
+          "question_id": "string",
+          "question_text": "string",
+          "category": "string",
+          "importance": "string",
+          "suggested_answer_format": "string"
+        }
+      ],
+      "total_questions": "number",
+      "rationale": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "questions": [
+        {
+          "question_id": "q1",
+          "question_text": "How would you describe your brand\u2019s preferred tone and voice (e.g., friendly, authoritative, professional, playful)?",
+          "category": "brand_tone",
+          "importance": "high",
+          "suggested_answer_format": "Short descriptive phrases (e.g., 'friendly and informative', 'professional yet approachable')"
+        },
+        {
+          "question_id": "q2",
+          "question_text": "Who is your primary target audience, and what are their main challenges or pain points?",
+          "category": "target_audience",
+          "importance": "high",
+          "suggested_answer_format": "Brief description (e.g., \u2018Small business owners struggling with digital marketing\u2019, \u2018Young families looking for eco-friendly products\u2019)"
+        },
+        {
+          "question_id": "q3",
+          "question_text": "What sets your product or service apart from competitors?",
+          "category": "differentiators",
+          "importance": "high",
+          "suggested_answer_format": "List of unique features, facts, or differentiators"
+        },
+        {
+          "question_id": "q4",
+          "question_text": "What is the primary goal you want to achieve with this content (e.g., drive traffic, increase conversions, educate)?",
+          "category": "content_goals",
+          "importance": "high",
+          "suggested_answer_format": "One-sentence goal statement"
+        },
+        {
+          "question_id": "q5",
+          "question_text": "Are there any specific keywords, phrases, or branding guidelines that should be included or avoided?",
+          "category": "other",
+          "importance": "medium",
+          "suggested_answer_format": "List of keywords/phrases or note if none"
+        }
+      ],
+      "total_questions": 5,
+      "rationale": "These questions cover essential areas required to craft targeted, effective content: clarifying tone, audience, differentiators, goals, and any specific requirements. Gathering this information reduces ambiguity and ensures alignment with brand and audience expectations."
+    },
+    "metadata": {
+      "agent_name": "Question Generator Agent",
+      "timestamp": "2024-06-17T14:20:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T12:49:34.297696",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "questions": [
+        {
+          "question_id": "q1",
+          "question_text": "How would you describe your brand\u2019s preferred tone and voice (e.g., friendly, authoritative, professional, playful)?",
+          "category": "brand_tone",
+          "importance": "high",
+          "suggested_answer_format": "Short descriptive phrases (e.g., 'friendly and informative', 'professional yet approachable')"
+        },
+        {
+          "question_id": "q2",
+          "question_text": "Who is your primary target audience, and what are their main challenges or pain points?",
+          "category": "target_audience",
+          "importance": "high",
+          "suggested_answer_format": "Brief description (e.g., \u2018Small business owners struggling with digital marketing\u2019, \u2018Young families looking for eco-friendly products\u2019)"
+        },
+        {
+          "question_id": "q3",
+          "question_text": "What sets your product or service apart from competitors?",
+          "category": "differentiators",
+          "importance": "high",
+          "suggested_answer_format": "List of unique features, facts, or differentiators"
+        },
+        {
+          "question_id": "q4",
+          "question_text": "What is the primary goal you want to achieve with this content (e.g., drive traffic, increase conversions, educate)?",
+          "category": "content_goals",
+          "importance": "high",
+          "suggested_answer_format": "One-sentence goal statement"
+        },
+        {
+          "question_id": "q5",
+          "question_text": "Are there any specific keywords, phrases, or branding guidelines that should be included or avoided?",
+          "category": "other",
+          "importance": "medium",
+          "suggested_answer_format": "List of keywords/phrases or note if none"
+        }
+      ],
+      "total_questions": 5,
+      "rationale": "These questions cover essential areas required to craft targeted, effective content: clarifying tone, audience, differentiators, goals, and any specific requirements. Gathering this information reduces ambiguity and ensures alignment with brand and audience expectations."
+    },
+    "metadata": {
+      "agent_name": "Question Generator Agent",
+      "timestamp": "2024-06-17T14:20:00Z"
+    }
+  }
+}

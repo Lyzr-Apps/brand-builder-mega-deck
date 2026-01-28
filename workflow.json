@@ -1,0 +1,93 @@
+{
+  "workflow": {
+    "name": "Video Script Generator - 2 Agent Direct Call",
+    "description": "Direct UI calls to 2 agents: Company Analyzer for analysis and script generation, Question Generator for follow-up questions",
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Input (Company Info)",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "company_analyzer",
+        "type": "Agent",
+        "label": "Company Analyzer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "697a04a3a5d355f8aa48b9cb",
+        "position": { "x": 400, "y": 100 }
+      },
+      {
+        "id": "question_generator",
+        "type": "Agent",
+        "label": "Question Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "697a04b888953e3309db36c2",
+        "position": { "x": 400, "y": 300 }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Results Output",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "company_analyzer",
+        "label": "Analyze & Generate Scripts"
+      },
+      {
+        "source": "user_input",
+        "target": "question_generator",
+        "label": "Generate Questions"
+      },
+      {
+        "source": "company_analyzer",
+        "target": "output_node"
+      },
+      {
+        "source": "question_generator",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "697a04a3a5d355f8aa48b9cb",
+      "name": "Company Analyzer Agent",
+      "description": "Analyzes company details, extracts messaging points, and generates personalized video scripts for different team members",
+      "role": "Company Analysis and Script Generation Specialist",
+      "type": "single",
+      "capabilities": [
+        "Company/product analysis",
+        "Messaging point extraction",
+        "Personalized script generation for multiple team members",
+        "Maintains consistent messaging with individual authenticity"
+      ]
+    },
+    {
+      "agent_id": "697a04b888953e3309db36c2",
+      "name": "Question Generator Agent",
+      "description": "Generates follow-up questions to gather additional context",
+      "role": "Question Generator",
+      "type": "single",
+      "capabilities": [
+        "Context-aware question generation",
+        "Follow-up question creation"
+      ]
+    }
+  ],
+  "architecture": "direct_call",
+  "architecture_notes": "UI directly calls both agents independently. No manager agent due to plan limits (2 agent maximum).",
+  "ui_workflow": [
+    "Step 1: User enters company/product information",
+    "Step 2: UI calls Company Analyzer Agent → displays messaging points",
+    "Step 3: UI calls Question Generator Agent → displays questions",
+    "Step 4: User answers questions",
+    "Step 5: UI calls Company Analyzer Agent again with answers + team info → generates scripts"
+  ]
+}

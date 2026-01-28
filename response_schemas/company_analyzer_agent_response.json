@@ -1,0 +1,104 @@
+{
+  "agent_name": "Company Analyzer Agent",
+  "agent_id": "697a04a3a5d355f8aa48b9cb",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes company details and generates structured messaging points, value propositions, features, and unique selling points for video script creation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "messaging_points": [
+        "string"
+      ],
+      "value_propositions": [
+        "string"
+      ],
+      "target_audience": "string",
+      "key_features": [
+        "string"
+      ],
+      "unique_selling_points": [
+        "string"
+      ],
+      "analysis_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "messaging_points": [
+        "Our solution streamlines processes and boosts productivity.",
+        "Designed for seamless integration with your existing tools.",
+        "Empowers teams with actionable insights and real-time data.",
+        "User-friendly interface ensures quick onboard and adoption."
+      ],
+      "value_propositions": [
+        "Increase efficiency across daily operations.",
+        "Accelerate decision-making with accurate analytics.",
+        "Minimize manual work through intelligent automation.",
+        "Reduce costs by optimizing workflows."
+      ],
+      "target_audience": "Businesses seeking to optimize team productivity and operational efficiency.",
+      "key_features": [
+        "Real-time analytics dashboard",
+        "Easy third-party integrations",
+        "Customizable workflow automation",
+        "Intuitive, modern UI",
+        "Comprehensive reporting tools"
+      ],
+      "unique_selling_points": [
+        "Unmatched ease of integration with popular business apps.",
+        "Truly customizable automation tailored to individual team needs.",
+        "Industry-leading speed in delivering actionable data.",
+        "24/7 responsive customer support."
+      ],
+      "analysis_summary": "The product is designed to help businesses improve productivity and streamline operations through real-time analytics, workflow automation, and seamless integration. Its primary audience includes organizations focused on enhancing team output while minimizing overhead. Unique selling propositions highlight its integration capabilities, customizable automation, and responsive support, making it an appealing choice for forward-thinking businesses."
+    },
+    "metadata": {
+      "agent_name": "Company Analyzer Agent",
+      "timestamp": "2024-06-09T17:28:44Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T12:49:25.363620",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "messaging_points": [
+        "Our solution streamlines processes and boosts productivity.",
+        "Designed for seamless integration with your existing tools.",
+        "Empowers teams with actionable insights and real-time data.",
+        "User-friendly interface ensures quick onboard and adoption."
+      ],
+      "value_propositions": [
+        "Increase efficiency across daily operations.",
+        "Accelerate decision-making with accurate analytics.",
+        "Minimize manual work through intelligent automation.",
+        "Reduce costs by optimizing workflows."
+      ],
+      "target_audience": "Businesses seeking to optimize team productivity and operational efficiency.",
+      "key_features": [
+        "Real-time analytics dashboard",
+        "Easy third-party integrations",
+        "Customizable workflow automation",
+        "Intuitive, modern UI",
+        "Comprehensive reporting tools"
+      ],
+      "unique_selling_points": [
+        "Unmatched ease of integration with popular business apps.",
+        "Truly customizable automation tailored to individual team needs.",
+        "Industry-leading speed in delivering actionable data.",
+        "24/7 responsive customer support."
+      ],
+      "analysis_summary": "The product is designed to help businesses improve productivity and streamline operations through real-time analytics, workflow automation, and seamless integration. Its primary audience includes organizations focused on enhancing team output while minimizing overhead. Unique selling propositions highlight its integration capabilities, customizable automation, and responsive support, making it an appealing choice for forward-thinking businesses."
+    },
+    "metadata": {
+      "agent_name": "Company Analyzer Agent",
+      "timestamp": "2024-06-09T17:28:44Z"
+    }
+  }
+}

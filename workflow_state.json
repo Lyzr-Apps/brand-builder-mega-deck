@@ -1,0 +1,23 @@
+{
+  "workflow_created": true,
+  "agents_created": true,
+  "total_agents": 2,
+  "agent_limit": 2,
+  "agents": {
+    "company_analyzer": {
+      "agent_id": "697a04a3a5d355f8aa48b9cb",
+      "name": "Company Analyzer Agent",
+      "status": "updated",
+      "capabilities": ["analysis", "script_generation"]
+    },
+    "question_generator": {
+      "agent_id": "697a04b888953e3309db36c2",
+      "name": "Question Generator Agent",
+      "status": "existing",
+      "capabilities": ["question_generation"]
+    }
+  },
+  "architecture": "direct_call",
+  "plan_limit_reached": true,
+  "notes": "Using 2-agent direct-call architecture due to plan limits. Company Analyzer handles both analysis and script generation."
+}
